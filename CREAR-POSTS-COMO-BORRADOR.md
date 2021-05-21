@@ -1,5 +1,3 @@
-# CREAR POSTS COMO BORRADOR
-
 ## Escenario:
  10 Escenarios de Crear un post como borrador con un pool de datos a-priori.
 
