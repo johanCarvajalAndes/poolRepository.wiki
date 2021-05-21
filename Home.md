@@ -1,1 +1,1 @@
-Home, por definir
+Home, por definir [Ver-generacion](Es-crear-post)
