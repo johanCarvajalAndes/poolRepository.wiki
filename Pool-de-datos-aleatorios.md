@@ -1,4 +1,4 @@
-## Escenario:
+## Escenarios:
  40 Escenarios para probar el menu General Settings con un pool de datos  aleatorios usando Fakerjs.
 
 ## Descripción: 
