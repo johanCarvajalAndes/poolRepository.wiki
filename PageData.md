@@ -1,5 +1,5 @@
 ## Escenario:
- 40 Escenarios de Crear una pagina como borrador con un pool de datos pseudo-aleatorio dinámico.
+ 40 Escenarios de Crear una pagina como borrador, publicarla y eliminarla con un pool de datos pseudo-aleatorio dinámico.
 
 ## Descripción: 
 Se realiza el loggeo de la persona en la pagina de ghost, se navega a la sección de pages y allí se genera un titulo de una pagina, la cual es guardada como borrador con inyección de datos de la API de Mockaroo. Posteriormente se guarda la pagina , se publica y se elimina.
