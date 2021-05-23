@@ -2,7 +2,7 @@
  20 Escenarios de Crear un post como borrador con un titulo de mas de 70 caracteres con pool de datos a-priori
 
 ## Descripción: 
-Se realiza un login, se navega hasta los Post, se escribe un texto precargado en el post, se verifica mensaje de titulo demasiado largo |
+Se realiza un login, se navega hasta los Post, se escribe un texto precargado en el post, se verifica que exista un mensaje de titulo demasiado largo.
 
 ## TIPO
 pool de datos a-priori aleatorio  de escenarios negativos
