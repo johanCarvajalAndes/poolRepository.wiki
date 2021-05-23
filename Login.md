@@ -9,7 +9,7 @@ pool de datos a-priori semi-aleatorio  de escenarios positivos
 
 ## Generación de datos:
 
-Para la generación de datos se utilizo la herramienta online: https://mockaroo.com/ y del json resultante se adicionaron variables de correo y contraseña validas.
+Para la generación de datos se utilizo la herramienta online: https://mockaroo.com/ y del json resultante se adicionaron variables de correo y contraseña validas, para algunos escenarios.
 
 Para los post se selecciono: 
 
