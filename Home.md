@@ -1,1 +1,11 @@
-Home, por definir [Ver-generacion](Es-crear-post)
+## Tabla de funcionalidades y Escenarios:
+
+
+| Funcionalidades | Escenarios | Descripción 	 |generacion|tipo|
+|-------------------------|---------------------------|---------------------------|-----------|------------------------|
+| Crear un post       | 20 Escenarios de Crear un post como borrador con un pool de datos a-priori | Se realiza un login, se navega hasta los Post, se escribe un texto precargado en el post, se verifica que exista en la lista de post, se elimina el post |[Ver-generacion](https://github.com/johanCarvajalAndes/poolRepository/wiki/CREAR-POSTS-COMO-BORRADOR)|pool de datos a-priori  de escenarios positivos|
+| Crear un post       | 20 Escenarios de Crear un post como borrador con un titulo de mas de 70 caracteres con pool de datos a-priori | Se realiza un login, se navega hasta los Post, se escribe un texto precargado en el post, se verifica que exista un mensaje de titulo demasiado largo. |[Ver-generacion](https://github.com/johanCarvajalAndes/poolRepository/wiki/CREAR-POSTS-COMO-BORRADOR-NEGATIVO)|pool de datos a-priori  de escenarios negativos|
+| Login  |10 Escenarios de Login con un pool de datos a-priori| Se digitan campos en email y contraseña y se valida la retroalimentacion|[Ver-generacion](https://github.com/johanCarvajalAndes/poolRepository/wiki/Login)|pool de datos a-priori de escenarios positivos|
+| Crear una página   | 40 Escenarios de Crear una pagina como borrador, publicarla y eliminarla con un pool de datos pseudo-aleatorio dinámico. | Se realiza un login, se navega hasta las paginas, se escribe un titulo el header de la pagina y se verifica que exista en la lista de pages |[Ver-generacion](https://github.com/johanCarvajalAndes/poolRepository/wiki/PageData)|pool de datos pseudo-aleatorio dinamico escenarios positivos.|
+|Crear Tag |40 Escenarios de creación y validación de tags en post y pages. | Se realiza el login, se direciona a tags se diligencia el nombre y el slug y se guarda|[Ver-generacion](https://github.com/johanCarvajalAndes/poolRepository/wiki/TagData)|pseudo-aleatorio dinamico escenarios positivos|
+|Configuraciones generales| 40 Escenarios para probar el menu General Settings con un pool de datos aleatorios usando Fakerjs.|Se realiza edicion y mverificacion de diferentes configuraciones disponibles del sistema de configuraciones generales|[Ver generación](https://github.com/johanCarvajalAndes/poolRepository/wiki/Pool-de-datos-aleatorios)|Tipo de dato aleatorio escenarios positivos|
