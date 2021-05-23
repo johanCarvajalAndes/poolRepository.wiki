@@ -1,5 +1,5 @@
 ## Escenario:
- 10 Escenarios de Crear un post como borrador con un pool de datos a-priori aleatorio.
+ 20 Escenarios de Crear un post como borrador con un pool de datos a-priori aleatorio.
 
 ## Descripción: 
 Se realiza un login, se navega hasta los Post, se escribe un texto precargado en el post, se verifica que exista en la lista de post, se elimina el post |
